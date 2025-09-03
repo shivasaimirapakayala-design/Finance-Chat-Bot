@@ -1,0 +1,24 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.example</groupId>
+  <artifactId>personal-finance-chatbot-backend</artifactId>
+  <version>1.0.0</version>
+  <packaging>jar</packaging>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-web</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>com.ibm.cloud</groupId>
+      <artifactId>cloudant</artifactId>
+      <version>0.0.47</version>
+    </dependency>
+    <dependency>
+      <groupId>com.ibm.watsonx</groupId>
+      <artifactId>granite-sdk</artifactId>
+      <version>1.0.0</version>
+    </dependency>
+  </dependencies>
+</project>
